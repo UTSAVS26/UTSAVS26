@@ -9,7 +9,7 @@
 <text class="sans ink" x="185" y="108" font-size="38" font-weight="700" letter-spacing="-1">411</text>
 <text class="mono mut" x="185" y="128" font-size="11" letter-spacing="1.2">FORKS</text>
 <path class="ln" d="M328 70V132"/>
-<text class="sans ink" x="342" y="108" font-size="38" font-weight="700" letter-spacing="-1">20</text>
+<text class="sans ink" x="342" y="108" font-size="38" font-weight="700" letter-spacing="-1">36</text>
 <text class="mono mut" x="342" y="128" font-size="11" letter-spacing="1.2">OSS PRs MERGED</text>
 <path class="ln" d="M484 70V132"/>
 <text class="sans ink" x="498" y="108" font-size="38" font-weight="700" letter-spacing="-1">104</text>
@@ -33,5 +33,5 @@
 <text class="sans ink" x="516" y="218" font-size="13">C++ <tspan class="mono mut" font-size="12">0.4%</tspan></text>
 <rect class="inkf" fill-opacity="0.24" x="655" y="209" width="10" height="10" rx="2"/>
 <text class="sans ink" x="673" y="218" font-size="13">Java <tspan class="mono mut" font-size="12">0.3%</tspan></text>
-<text class="mono mut" x="812" y="246" font-size="10" text-anchor="end">updated 2026-11-30</text>
+<text class="mono mut" x="812" y="246" font-size="10" text-anchor="end">updated 2026-12-01</text>
 </svg>
