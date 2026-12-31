@@ -18,7 +18,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT, "README.md")
 SKIP_LANGS = {"Jupyter Notebook", "HTML", "CSS", "SCSS", "JavaScript", "TypeScript", "Vue"}  # keep the card focused on AI/ML + systems code
-PINNED_REPOS = ["q-scope", "Klyvren"]  # always first on the featured list, in this order
+PINNED_REPOS = ["Klyvren", "q-scope"]  # always first on the featured list, in this order
 EXCLUDE_REPOS = {"Personalized-News-Aggregator", "Micro-Doppler-Based-Target-Classification"}  # web-heavy repos stay off the featured list
 
 

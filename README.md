@@ -12,8 +12,8 @@ I build intelligent systems and research-driven engineering solutions, working a
 
 - **AI/ML Research Engineer at M3AI.** Turning commercial real estate financial documents into structured, validated financial models, with AWS Textract, LLM extraction and deterministic reconciliation.
 - **Open source, on my own time:**
-  - **[Q-Scope](https://github.com/UTSAVS26/q-scope)**: a self-hostable platform for exploring temporal transaction networks. The classical foundation (import, graph engine, web interface, self-hosting) is built; the research goal is to test whether quantum optimization can improve evidence selection.
   - **[Klyvren](https://github.com/UTSAVS26/Klyvren)**: a small cryptography toolkit for Rust, Python and the command line, designed to be hard to misuse. Release candidate, not yet independently reviewed.
+  - **[Q-Scope](https://github.com/UTSAVS26/q-scope)**: a self-hostable platform for exploring temporal transaction networks. The classical foundation (import, graph engine, web interface, self-hosting) is built; the research goal is to test whether quantum optimization can improve evidence selection.
 - **Also in progress:** GPU Engine (memory-efficient kernels in Triton).
 
 <img alt="Focus" src="assets/focush-dark.svg" width="100%">
@@ -50,8 +50,8 @@ I build intelligent systems and research-driven engineering solutions, working a
 
 <!--START_SECTION:projects-->
 <table><tr>
-<td width="50%"><a href="https://github.com/UTSAVS26/q-scope"><img src="assets/project-1.svg?v=770b5c1f" alt="q-scope" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/UTSAVS26/Klyvren"><img src="assets/project-2.svg?v=9bf29bef" alt="Klyvren" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/Klyvren"><img src="assets/project-1.svg?v=536a1b49" alt="Klyvren" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/q-scope"><img src="assets/project-2.svg?v=f5fcb729" alt="q-scope" width="100%"/></a></td>
 </tr><tr>
 <td width="50%"><a href="https://github.com/UTSAVS26/PyVerse"><img src="assets/project-3.svg?v=10b3361f" alt="PyVerse" width="100%"/></a></td>
 <td width="50%"><a href="https://github.com/UTSAVS26/PySnippets"><img src="assets/project-4.svg?v=28f31f71" alt="PySnippets" width="100%"/></a></td>
@@ -61,7 +61,7 @@ I build intelligent systems and research-driven engineering solutions, working a
 <img alt="GitHub, live" src="assets/liveh-dark.svg" width="100%">
 
 <!--START_SECTION:stats-->
-<img alt="Live GitHub stats" src="assets/stats.svg?v=bd02a70c" width="100%">
+<img alt="Live GitHub stats" src="assets/stats.svg?v=0b397bf2" width="100%">
 <!--END_SECTION:stats-->
 
 <img alt="Contribution snake" src="https://raw.githubusercontent.com/UTSAVS26/UTSAVS26/output/snake-dark.svg?v=2" width="100%">
