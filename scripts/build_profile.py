@@ -3,6 +3,7 @@
   python scripts/build_profile.py stats     -> assets/stats.svg + README projects table
   python scripts/build_profile.py activity  -> README recent-activity list
 """
+import hashlib
 import html
 import json
 import os
@@ -49,6 +50,11 @@ def replace_section(name, body):
     new = pat.sub(lambda m: f"{m.group(1)}\n{body}\n{m.group(2)}", text)
     if new != text:
         open(README, "w", encoding="utf8", newline="\n").write(new)
+
+
+def version_of(content):
+    """Short fingerprint of an image's content. Added to the image link so GitHub and browsers fetch a changed image instead of a cached one."""
+    return hashlib.sha1(content.encode("utf8")).hexdigest()[:8]
 
 
 def ago(iso):
@@ -112,7 +118,9 @@ def stats():
     o.append(f'<text class="mono mut" x="{W - 28}" y="{H - 14}" font-size="10" text-anchor="end">updated {datetime.now(timezone.utc):%Y-%m-%d}</text>')
     o.append("</svg>")
     os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
-    open(os.path.join(ROOT, "assets", "stats.svg"), "w", encoding="utf8", newline="\n").write("\n".join(o))
+    stats_card = "\n".join(o)
+    open(os.path.join(ROOT, "assets", "stats.svg"), "w", encoding="utf8", newline="\n").write(stats_card)
+    replace_section("stats", f'<img alt="Live GitHub stats" src="assets/stats.svg?v={version_of(stats_card)}" width="100%">')
 
     candidates = [r for r in repos if r["name"].lower() != USER.lower() and r["name"] not in EXCLUDE_REPOS and r["description"]]
     pinned = [r for name in PINNED_REPOS for r in candidates if r["name"] == name]
@@ -135,7 +143,7 @@ def stats():
                f'<text class="mono ink" x="24" y="134" font-size="12">{html.escape(lang)}</text>'
                f'<text class="mono ink" x="386" y="134" font-size="12" text-anchor="end">{r["stargazers_count"]} stars</text></svg>')
         open(os.path.join(ROOT, "assets", f"project-{i + 1}.svg"), "w", encoding="utf8", newline="\n").write(svg)
-        cells.append(f'<a href="{r["html_url"]}"><img src="assets/project-{i + 1}.svg" alt="{html.escape(r["name"])}" width="100%"/></a>')
+        cells.append(f'<a href="{r["html_url"]}"><img src="assets/project-{i + 1}.svg?v={version_of(svg)}" alt="{html.escape(r["name"])}" width="100%"/></a>')
     rows = ['<table><tr>']
     for i, c in enumerate(cells):
         rows.append(f'<td width="50%">{c}</td>')

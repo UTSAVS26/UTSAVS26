@@ -50,17 +50,19 @@ I build intelligent systems and research-driven engineering solutions, working a
 
 <!--START_SECTION:projects-->
 <table><tr>
-<td width="50%"><a href="https://github.com/UTSAVS26/q-scope"><img src="assets/project-1.svg" alt="q-scope" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/UTSAVS26/Klyvren"><img src="assets/project-2.svg" alt="Klyvren" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/q-scope"><img src="assets/project-1.svg?v=770b5c1f" alt="q-scope" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/Klyvren"><img src="assets/project-2.svg?v=9bf29bef" alt="Klyvren" width="100%"/></a></td>
 </tr><tr>
-<td width="50%"><a href="https://github.com/UTSAVS26/PyVerse"><img src="assets/project-3.svg" alt="PyVerse" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/UTSAVS26/PySnippets"><img src="assets/project-4.svg" alt="PySnippets" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/PyVerse"><img src="assets/project-3.svg?v=10b3361f" alt="PyVerse" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/PySnippets"><img src="assets/project-4.svg?v=28f31f71" alt="PySnippets" width="100%"/></a></td>
 </tr></table>
 <!--END_SECTION:projects-->
 
 <img alt="GitHub, live" src="assets/liveh-dark.svg" width="100%">
 
-<img alt="Live GitHub stats" src="assets/stats.svg" width="100%">
+<!--START_SECTION:stats-->
+<img alt="Live GitHub stats" src="assets/stats.svg?v=dc4de7fd" width="100%">
+<!--END_SECTION:stats-->
 
 <img alt="Contribution snake" src="https://raw.githubusercontent.com/UTSAVS26/UTSAVS26/output/snake-dark.svg?v=2" width="100%">
 
