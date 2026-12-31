@@ -11,7 +11,10 @@ I build intelligent systems and research-driven engineering solutions, working a
 <img alt="Now" src="assets/now-dark.svg" width="100%">
 
 - **AI/ML Research Engineer at M3AI.** Turning commercial real estate financial documents into structured, validated financial models, with AWS Textract, LLM extraction and deterministic reconciliation.
-- **On the side:** Verity (reliability of research code) and GPU Engine (memory-efficient kernels in Triton).
+- **Open source, on my own time:**
+  - **[Q-Scope](https://github.com/UTSAVS26/q-scope)**: a self-hostable platform for exploring temporal transaction networks. The classical foundation (import, graph engine, web interface, self-hosting) is built; the research goal is to test whether quantum optimization can improve evidence selection.
+  - **[Klyvren](https://github.com/UTSAVS26/Klyvren)**: a small cryptography toolkit for Rust, Python and the command line, designed to be hard to misuse. Release candidate, not yet independently reviewed.
+- **Also in progress:** GPU Engine (memory-efficient kernels in Triton).
 
 <img alt="Focus" src="assets/focush-dark.svg" width="100%">
 
@@ -36,7 +39,7 @@ I build intelligent systems and research-driven engineering solutions, working a
 
 | | |
 | :-- | :-- |
-| **Languages** | `Python` `SQL` `C/C++` `Java` |
+| **Languages** | `Python` `Rust` `TypeScript` `SQL` `C/C++` `Java` |
 | **AI / ML** | `PyTorch` `TensorFlow` `scikit-learn` `LLMs` `RAG` |
 | **Document AI** | `AWS Textract` `Azure OpenAI` `Pandas` `OpenPyXL` |
 | **GPU** | `Triton` `NVIDIA GPUs` `Memory optimization` |
