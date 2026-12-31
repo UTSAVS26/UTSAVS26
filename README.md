@@ -50,11 +50,11 @@ I build intelligent systems and research-driven engineering solutions, working a
 
 <!--START_SECTION:projects-->
 <table><tr>
-<td width="50%"><a href="https://github.com/UTSAVS26/PyVerse"><img src="assets/project-1.svg" alt="PyVerse" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/UTSAVS26/PySnippets"><img src="assets/project-2.svg" alt="PySnippets" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/q-scope"><img src="assets/project-1.svg" alt="q-scope" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/Klyvren"><img src="assets/project-2.svg" alt="Klyvren" width="100%"/></a></td>
 </tr><tr>
-<td width="50%"><a href="https://github.com/UTSAVS26/DungeonLM"><img src="assets/project-3.svg" alt="DungeonLM" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/UTSAVS26/NLP-Algorithms"><img src="assets/project-4.svg" alt="NLP-Algorithms" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/PyVerse"><img src="assets/project-3.svg" alt="PyVerse" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/UTSAVS26/PySnippets"><img src="assets/project-4.svg" alt="PySnippets" width="100%"/></a></td>
 </tr></table>
 <!--END_SECTION:projects-->
 

@@ -17,6 +17,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT, "README.md")
 SKIP_LANGS = {"Jupyter Notebook", "HTML", "CSS", "SCSS", "JavaScript", "TypeScript", "Vue"}  # keep the card focused on AI/ML + systems code
+PINNED_REPOS = ["q-scope", "Klyvren"]  # always first on the featured list, in this order
 EXCLUDE_REPOS = {"Personalized-News-Aggregator", "Micro-Doppler-Based-Target-Classification"}  # web-heavy repos stay off the featured list
 
 
@@ -113,7 +114,10 @@ def stats():
     os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
     open(os.path.join(ROOT, "assets", "stats.svg"), "w", encoding="utf8", newline="\n").write("\n".join(o))
 
-    feat = sorted((r for r in repos if r["name"].lower() != USER.lower() and r["name"] not in EXCLUDE_REPOS and r["description"]), key=lambda r: (-r["stargazers_count"], r["pushed_at"]), reverse=False)[:4]
+    candidates = [r for r in repos if r["name"].lower() != USER.lower() and r["name"] not in EXCLUDE_REPOS and r["description"]]
+    pinned = [r for name in PINNED_REPOS for r in candidates if r["name"] == name]
+    others = sorted((r for r in candidates if r["name"] not in PINNED_REPOS), key=lambda r: (-r["stargazers_count"], r["pushed_at"]))
+    feat = (pinned + others)[:4]
     import textwrap
     cells = []
     for i, r in enumerate(feat):
