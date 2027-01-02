@@ -61,7 +61,7 @@ I build intelligent systems and research-driven engineering solutions, working a
 <img alt="GitHub, live" src="assets/liveh-dark.svg" width="100%">
 
 <!--START_SECTION:stats-->
-<img alt="Live GitHub stats" src="assets/stats.svg?v=4c7eaa4d" width="100%">
+<img alt="Live GitHub stats" src="assets/stats.svg?v=2a1e9e5e" width="100%">
 <!--END_SECTION:stats-->
 
 <img alt="Contribution snake" src="https://raw.githubusercontent.com/UTSAVS26/UTSAVS26/output/snake-dark.svg?v=2" width="100%">
